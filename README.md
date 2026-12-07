@@ -1,7 +1,6 @@
 # Miguel Duarte
 
-**Desarrollador de software · Cofundador de [Sparrows Devs](https://sparrows.uy)**
-Uruguay
+**Desarrollador de software · Cofundador de [Sparrows Devs](https://sparrows.uy)** · Uruguay
 
 Desarrollo soluciones tecnológicas completas: sistemas de gestión y plataformas web, desde la base de datos y la lógica del servidor hasta la interfaz y el servidor Linux donde se ejecutan. Soy cofundador de Sparrows Devs, un equipo uruguayo de desarrollo de software que nació como proyecto académico en UTU y decidió convertirse en una empresa real.
 
